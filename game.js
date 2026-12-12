@@ -53,7 +53,7 @@ var STR = {
 ar:{
  title:'شطرنج', play:'العب ضد الكمبيوتر', local:'لاعبين على نفس الجهاز', analysis:'تحليل', engineLoading:'Stockfish بيحمّل…', engineReady:'Stockfish جاهز', engineFail:'المحرك مش شغال', engineWasm:'سريع (WASM)', engineAsm:'JS',
  you:'أنت', white:'الأبيض', black:'الأسود', p1:'اللاعب ١ (أبيض)', p2:'اللاعب ٢ (أسود)', yourTurn:'دورك', whiteTurn:'دور الأبيض', blackTurn:'دور الأسود', thinking:'Stockfish بيفكر…', check:'كش!',
- newGame:'لعبة جديدة', undo:'تراجع', hint:'تلميح', resign:'استسلم', flip:'اقلب اللوحة', save:'احفظ', games:'المحفوظات', io:'FEN / PGN', settings:'الإعدادات', ccTitle:'مبارياتي من chess.com', ccUser:'اسمك على chess.com (أو لينك البروفايل)', ccPh:'مثلا: hikaru', ccGet:'هات المباريات', ccLoading:'بحمّل المباريات…', ccGames:'مباراة', ccNone:'مفيش مباريات عادية لقيتها', ccMore:'مباريات أقدم', ccAn:'حلّل', ccW:'كسبت', ccD:'تعادل', ccL:'خسرت', ccRated:'مصنّفة', ccCas:'ودية', ccDaily:'يومي', ccDay:' يوم', ccMin:'د', ccBad:'اكتب اسم مستخدم صحيح (حروف وأرقام و _ و - بس).', ccNf:'مفيش لاعب بالاسم ده على chess.com. راجع الاسم.', ccRl:'chess.com طلب نستنى شوية (طلبات كتير). جرب بعد دقيقة.', ccOff:'مفيش نت دلوقتي. وصّل وجرب تاني.', ccNet:'مقدرتش أوصل لـ chess.com. ممكن النت واقع، أو الاستضافة بتمنع الاتصال. جرب نسخة الأوفلاين (الملف المرفق) أو الصق الـ PGN يدوي من زرار FEN / PGN.', ccHttp:'chess.com رجّع خطأ', ccBadPgn:'مقدرتش أفتح المباراة دي (ممكن نوع لعب مختلف).', ccBtn:'chess.com',
+ newGame:'لعبة جديدة', undo:'تراجع', hint:'تلميح', resign:'استسلم', flip:'اقلب اللوحة', save:'احفظ', games:'المحفوظات', io:'FEN / PGN', settings:'الإعدادات', ccTitle:'مبارياتي من chess.com', ccUser:'اسمك على chess.com (أو لينك البروفايل)', ccPh:'مثلا: hikaru', ccGet:'هات المباريات', ccLoading:'بحمّل المباريات…', ccGames:'مباراة', ccNone:'مفيش مباريات عادية لقيتها', ccMore:'مباريات أقدم', ccAn:'حلّل', ccW:'كسبت', ccD:'تعادل', ccL:'خسرت', ccRated:'مصنّفة', ccCas:'ودية', ccDaily:'يومي', ccDay:' يوم', ccMin:'د', ccBad:'اكتب اسم مستخدم صحيح (حروف وأرقام و _ و - بس).', ccNf:'مفيش لاعب بالاسم ده على chess.com. راجع الاسم.', ccRl:'chess.com طلب نستنى شوية (طلبات كتير). جرب بعد دقيقة.', ccOff:'مفيش نت دلوقتي. وصّل وجرب تاني.', ccNet:'مقدرتش أوصل لـ chess.com. ممكن النت واقع، أو الاستضافة بتمنع الاتصال. جرب نسخة الأوفلاين (الملف المرفق) أو الصق الـ PGN يدوي من زرار FEN / PGN.', ccHttp:'chess.com رجّع خطأ', ccBadPgn:'مقدرتش أفتح المباراة دي (ممكن نوع لعب مختلف).', ccBtn:'chess.com', lxTitle:'مبارياتي من lichess', lxUser:'اسمك على lichess (أو لينك البروفايل)', lxPh:'مثلا: DrNykterstein', lxGet:'هات المباريات', lxLoading:'بحمّل المباريات…', lxGames:'مباراة', lxNone:'مفيش مباريات عادية لقيتها', lxMore:'مباريات أقدم', lxAn:'حلّل', lxW:'كسبت', lxD:'تعادل', lxL:'خسرت', lxRated:'مصنّفة', lxCas:'ودية', lxDaily:'يومي', lxBad:'اكتب اسم مستخدم صحيح (حروف وأرقام و _ و - بس).', lxNf:'مفيش لاعب بالاسم ده على lichess. راجع الاسم.', lxRl:'lichess طلب نستنى شوية (طلبات كتير). جرب بعد دقيقة.', lxOff:'مفيش نت دلوقتي. وصّل وجرب تاني.', lxNet:'مقدرتش أوصل لـ lichess. ممكن النت واقع. جرب تاني، أو الصق الـ PGN يدوي من زرار FEN / PGN.', lxHttp:'lichess رجّع خطأ', lxBadPgn:'مقدرتش أفتح المباراة دي (ممكن نوع لعب مختلف).', lxBtn:'lichess',
  start:'ابدأ اللعب', splashTxt:'العب ضد Stockfish أو حلّل أي مباراة بأقوى محرك، كله شغال جوه المتصفح حتى أوفلاين.', 
  yourColor:'لونك', rnd:'عشوائي', level:'مستوى الخصم', time:'الوقت', noClock:'من غير ساعة', min:'د', 
  begin:'يلا نبدأ', cancel:'إلغاء', close:'إغلاق', analyzeGame:'حلل المباراة', again:'العب تاني', 
@@ -76,7 +76,7 @@ ar:{
 en:{
  title:'Chess', play:'Play vs Computer', local:'2 Players', analysis:'Analysis', engineLoading:'Loading Stockfish…', engineReady:'Stockfish ready', engineFail:'Engine unavailable', engineWasm:'fast (WASM)', engineAsm:'JS',
  you:'You', white:'White', black:'Black', p1:'Player 1 (White)', p2:'Player 2 (Black)', yourTurn:'Your move', whiteTurn:'White to move', blackTurn:'Black to move', thinking:'Stockfish is thinking…', check:'Check!',
- newGame:'New game', undo:'Undo', hint:'Hint', resign:'Resign', flip:'Flip board', save:'Save', games:'Saved', io:'FEN / PGN', settings:'Settings', ccTitle:'My games from chess.com', ccUser:'Your chess.com username (or profile link)', ccPh:'e.g. hikaru', ccGet:'Get games', ccLoading:'Loading games…', ccGames:'games', ccNone:'No standard games found', ccMore:'Older games', ccAn:'Analyse', ccW:'Won', ccD:'Draw', ccL:'Lost', ccRated:'Rated', ccCas:'Casual', ccDaily:'Daily', ccDay:' d', ccMin:'min', ccBad:'Enter a valid username (letters, digits, _ and - only).', ccNf:'No chess.com player with that name. Check the spelling.', ccRl:'chess.com asked us to slow down (too many requests). Try again in a minute.', ccOff:'You are offline. Reconnect and try again.', ccNet:'Could not reach chess.com. You may be offline, or the host blocks the connection. Try the offline file, or paste a PGN with the FEN / PGN button.', ccHttp:'chess.com returned an error', ccBadPgn:'Could not open that game (maybe a different variant).', ccBtn:'chess.com',
+ newGame:'New game', undo:'Undo', hint:'Hint', resign:'Resign', flip:'Flip board', save:'Save', games:'Saved', io:'FEN / PGN', settings:'Settings', ccTitle:'My games from chess.com', ccUser:'Your chess.com username (or profile link)', ccPh:'e.g. hikaru', ccGet:'Get games', ccLoading:'Loading games…', ccGames:'games', ccNone:'No standard games found', ccMore:'Older games', ccAn:'Analyse', ccW:'Won', ccD:'Draw', ccL:'Lost', ccRated:'Rated', ccCas:'Casual', ccDaily:'Daily', ccDay:' d', ccMin:'min', ccBad:'Enter a valid username (letters, digits, _ and - only).', ccNf:'No chess.com player with that name. Check the spelling.', ccRl:'chess.com asked us to slow down (too many requests). Try again in a minute.', ccOff:'You are offline. Reconnect and try again.', ccNet:'Could not reach chess.com. You may be offline, or the host blocks the connection. Try the offline file, or paste a PGN with the FEN / PGN button.', ccHttp:'chess.com returned an error', ccBadPgn:'Could not open that game (maybe a different variant).', ccBtn:'chess.com', lxTitle:'My games from lichess', lxUser:'Your lichess username (or profile link)', lxPh:'e.g. DrNykterstein', lxGet:'Get games', lxLoading:'Loading games…', lxGames:'games', lxNone:'No standard games found', lxMore:'Older games', lxAn:'Analyse', lxW:'Won', lxD:'Draw', lxL:'Lost', lxRated:'Rated', lxCas:'Casual', lxDaily:'Daily', lxBad:'Enter a valid username (letters, digits, _ and - only).', lxNf:'No lichess player with that name. Check the spelling.', lxRl:'lichess asked us to slow down (too many requests). Try again in a minute.', lxOff:'You are offline. Reconnect and try again.', lxNet:'Could not reach lichess. You may be offline. Try again, or paste a PGN with the FEN / PGN button.', lxHttp:'lichess returned an error', lxBadPgn:'Could not open that game (maybe a different variant).', lxBtn:'lichess',
  start:'Start playing', splashTxt:'Play Stockfish or analyze any game with a world-class engine, all running in your browser, even offline.',
  yourColor:'Your color', rnd:'Random', level:'Opponent strength', time:'Time control', noClock:'No clock', min:'min',
  begin:'Start', cancel:'Cancel', close:'Close', analyzeGame:'Analyze game', again:'Play again',
@@ -360,7 +360,7 @@ function buildPanel(){
   if(m==='analysis'){
     h+='<div class="cx-card"><h4><span>'+t('review')+'</span></h4><div id="cx-revctl"></div><div id="cx-rev"></div></div>';
   }
-  h+='<div class="cx-row" style="margin-top:0;justify-content:center"><button class="cx-btn" data-act="save">💾 '+t('save')+'</button><button class="cx-btn" data-act="games">📂 '+t('games')+'</button><button class="cx-btn" data-act="io">📋 '+t('io')+'</button><button class="cx-btn" data-act="cc">♟ '+t('ccBtn')+'</button></div>';
+  h+='<div class="cx-row" style="margin-top:0;justify-content:center"><button class="cx-btn" data-act="save">💾 '+t('save')+'</button><button class="cx-btn" data-act="games">📂 '+t('games')+'</button><button class="cx-btn" data-act="io">📋 '+t('io')+'</button><button class="cx-btn" data-act="cc">♟ '+t('ccBtn')+'</button><button class="cx-btn" data-act="lx">♞ '+t('lxBtn')+'</button></div>';
   p.innerHTML=h;
   updateAll();
 }
@@ -1128,6 +1128,113 @@ function ccModal(){
   inp.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); go(); } });
   if(S.settings.ccUser){ go(); } else { setTimeout(function(){ try{inp.focus();}catch(x){} },50); }
 }
+
+/* ----- lichess import ----- */
+function lxParseUser(v){
+  v=String(v||'').trim(); v=v.replace(/[?#].*$/,'').replace(/\/+$/,'');
+  var m=v.split('/@/'); if(m.length>1) v=m[1];
+  v=v.replace(/^@/,'');
+  return /^[A-Za-z0-9_-]{2,30}$/.test(v)?v:'';
+}
+function lxFetch(url){
+  return fetch(url).then(function(r){
+    if(r.status===404){ var ct=String(r.headers.get('content-type')||''); var e=new Error('nf'); e.cc=(ct.indexOf('json')<0?'net':'nf'); throw e; }
+    if(r.status===429){ var e2=new Error('rl'); e2.cc='rl'; throw e2; }
+    if(!r.ok){ var e3=new Error('http'); e3.cc='http'; e3.status=r.status; throw e3; }
+    return r.text();
+  },function(){ var e4=new Error('net'); e4.cc='net'; throw e4; });
+}
+function lxHeaders(chunk){
+  var h={}, re=/\[(\w+)\s+"([^"]*)"\]/g, m;
+  while((m=re.exec(chunk))) h[m[1]]=m[2];
+  return h;
+}
+function lxWhen(h){
+  if(!h.UTCDate||!h.UTCTime) return null;
+  var d=h.UTCDate.split('.'), t=h.UTCTime.split(':');
+  if(d.length!==3||t.length<2) return null;
+  var ms=Date.UTC(+d[0],+d[1]-1,+d[2],+t[0],+t[1],+(t[2]||0));
+  return isNaN(ms)?null:ms;
+}
+function lxSplit(txt){
+  return String(txt||'').replace(/\r/g,'').split(/\n(?=\[Event )/).filter(function(p){ return p.indexOf('[Event')===0; });
+}
+function lxGame(chunk,user){
+  var h=lxHeaders(chunk);
+  if(h.Variant&&h.Variant!=='Standard') return null;
+  if(!h.Result||h.Result==='*') return null;
+  var u=String(user).toLowerCase(), w=String(h.White||''), b=String(h.Black||'');
+  var isW=w.toLowerCase()===u;
+  var o=h.Result==='1/2-1/2'?'d':(h.Result==='1-0'?(isW?'w':'l'):(isW?'l':'w'));
+  var tc=h.TimeControl||'';
+  return {id:h.GameId||'', o:o, isW:isW, opp:isW?b:w, oppElo:isW?h.BlackElo:h.WhiteElo,
+    when:lxWhen(h), tcl:/^\d/.test(tc)?ccTc(tc):t('lxDaily'), rated:/^rated/i.test(h.Event||''), pgn:chunk};
+}
+function lxModal(){
+  var games=[], seen={}, cur='', busy=false, until=0, ended=false;
+  var h='<h3><span>♞ '+t('lxTitle')+'</span><button class="cx-ib" data-c="close">✕</button></h3>'+
+   '<div class="cx-fld"><label>'+t('lxUser')+'</label><div class="cx-row" style="margin:0"><input id="cx-lxu" class="cx-in" type="text" dir="ltr" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="'+t('lxPh')+'" value="'+esc(S.settings.lxUser||'')+'"><button class="cx-btn pri" data-c="go">'+t('lxGet')+'</button></div></div>'+
+   '<div id="cx-lxm" class="cx-ccm"></div><div id="cx-lxl" class="cx-gl" style="max-height:52vh;overflow:auto"></div><div id="cx-lxmore" class="cx-row" style="justify-content:center"></div>';
+  var ov=openModal(h); var inp=ov.querySelector('#cx-lxu'), msg=ov.querySelector('#cx-lxm'), lst=ov.querySelector('#cx-lxl'), more=ov.querySelector('#cx-lxmore');
+  function say(s,bad){ msg.textContent=s||''; msg.style.color=bad?'var(--bad)':'var(--mut)'; }
+  function err(e){
+    var k=e&&e.cc; var s=k==='nf'?t('lxNf'):k==='rl'?t('lxRl'):k==='net'?(navigator.onLine===false?t('lxOff'):t('lxNet')):k==='http'?t('lxHttp')+' ('+e.status+')':t('lxNet');
+    say(s,true);
+  }
+  function draw(){
+    var html='';
+    games.forEach(function(g,i){
+      var when=g.when?new Date(g.when):null;
+      var ds=when?when.toLocaleDateString(S.settings.lang==='ar'?'ar-EG':'en-GB',{day:'numeric',month:'short'})+' '+when.toLocaleTimeString(S.settings.lang==='ar'?'ar-EG':'en-GB',{hour:'2-digit',minute:'2-digit'}):'';
+      var col=g.o==='w'?'#4ade80':g.o==='d'?'#fbbf24':'#f87171', lab=g.o==='w'?t('lxW'):g.o==='d'?t('lxD'):t('lxL');
+      html+='<div class="cx-g"><div class="i"><b><span style="color:'+col+'">'+lab+'</span> · '+t('vs')+' <bdi dir="ltr">'+esc(g.opp||'?')+(g.oppElo?' ('+esc(g.oppElo)+')':'')+'</bdi></b><small>'+(g.isW?'⬜ ':'⬛ ')+esc(g.tcl)+' · '+(g.rated?t('lxRated'):t('lxCas'))+' · '+ds+'</small></div><button class="cx-btn sm" data-c="open" data-i="'+i+'">'+t('lxAn')+'</button></div>';
+    });
+    if(!games.length) html='<div class="cx-empty">'+t('lxNone')+'</div>';
+    lst.innerHTML=html;
+    more.innerHTML=(until>0&&!ended)?'<button class="cx-btn" data-c="more">'+t('lxMore')+'</button>':'';
+  }
+  function load(){
+    var url='https://lichess.org/api/games/user/'+encodeURIComponent(cur)+'?max=20&clocks=false&evals=false&opening=false&ongoing=false'+(until?'&until='+until:'');
+    return lxFetch(url).then(function(txt){
+      var chunks=lxSplit(txt), got=0, oldest=0;
+      chunks.forEach(function(ch){
+        var g=lxGame(ch,cur); if(!g) return;
+        got++;
+        if(!seen[g.id||('#'+games.length)]){ seen[g.id||('#'+games.length)]=1; games.push(g); }
+        if(g.when&&(!oldest||g.when<oldest)) oldest=g.when;
+      });
+      if(chunks.length<20||!oldest){ ended=true; until=0; } else until=oldest-1;
+      return got;
+    });
+  }
+  function fill(n){
+    n=n||0;
+    if(until<=0||ended||games.length>=20||n>=3) return Promise.resolve();
+    return load().then(function(){ return games.length<10?fill(n+1):null; });
+  }
+  function go(){
+    if(busy) return; var u=lxParseUser(inp.value);
+    if(!u){ say(t('lxBad'),true); return; }
+    busy=true; say(t('lxLoading')); lst.innerHTML=''; more.innerHTML=''; games=[]; seen={}; until=0; ended=false; cur=u;
+    load().then(function(){ return fill(0); }).then(function(){
+      S.settings.lxUser=u; saveSettings();
+      say(games.length?(u+' · '+games.length+' '+t('lxGames')):t('lxNone'),!games.length); draw();
+    }).catch(err).then(function(){ busy=false; });
+  }
+  ov.addEventListener('click',function(e){
+    var b=e.target.closest('[data-c]'); if(!b) return; var k=b.dataset.c;
+    if(k==='close') closeModal();
+    else if(k==='go') go();
+    else if(k==='more'){ if(busy) return; busy=true; say(t('lxLoading')); fill(0).then(function(){ say(cur+' · '+games.length+' '+t('lxGames')); draw(); }).catch(err).then(function(){ busy=false; }); }
+    else if(k==='open'){
+      var g=games[+b.dataset.i]; if(!g) return;
+      if(loadText(g.pgn)){ closeModal(); if(!g.isW){ S.flipped=true; flipRefresh(); saveCur(); } }
+      else say(t('lxBadPgn'),true);
+    }
+  });
+  inp.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); go(); } });
+  if(S.settings.lxUser){ go(); } else { setTimeout(function(){ try{inp.focus();}catch(x){} },50); }
+}
 function ioModal(){
   var g=G(), tab='pgn';
   function body(){ return tab==='fen'?curFen():pgnText(); }
@@ -1165,7 +1272,7 @@ var ACT={
  mode:function(b){ var m=b.dataset.v; if(m===S.mode) return; if(m==='analysis'){ var had=G().plies.length>0; setMode(m,had); if(!had){} S.game.clocks=null; } else { setMode(m,false); } },
  lang:function(){ S.settings.lang=S.settings.lang==='ar'?'en':'ar'; saveSettings(); mount(); bindAfterMount(); rebuildPieces(); updateAll(); },
  sound:function(b){ S.settings.sound=!S.settings.sound; saveSettings(); b.textContent=S.settings.sound?'🔊':'🔇'; b.classList.toggle('on',S.settings.sound); snd('move'); },
- settings:settingsModal, games:gamesModal, io:ioModal, cc:ccModal, save:function(){ saveGame(); },
+ settings:settingsModal, games:gamesModal, io:ioModal, cc:ccModal, lx:lxModal, save:function(){ saveGame(); },
  enter:function(){ S.entered=true; var sp=$('#cx-splash'); sp.classList.add('hide'); audioWake(); snd('start'); setTimeout(function(){ if(S.mode==='play'&&!S.gameStarted) newGameModal(); },350); },
  new:function(){ closeOver(); newGameModal(); },
  undo:function(){
@@ -1224,3 +1331,4 @@ return {state:S, ACT:ACT, applyMove:applyMove, curFen:curFen, destroy:function()
 }
 window.ChessApp={init:init};
 })();
+
